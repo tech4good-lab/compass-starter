@@ -26,6 +26,8 @@ export class HomeComponent implements OnInit {
   
   // --------------- LOCAL UI STATE ----------------------
 
+  myVar = signal("i love ice cream");
+
   // --------------- COMPUTED DATA -----------------------
 
   // --------------- EVENT HANDLING ----------------------
